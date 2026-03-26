@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  /* Halkan ayaan ku qeexaynaa midabada Manhal Hospital */
+  --color-primary: #e21e26;    /* Casaanka Logo-da */
+  --color-secondary: #000000;  /* Madowga Logo-da */
+  --color-accent: #f8f9fa;     /* Cawl khafiif ah */
+}
